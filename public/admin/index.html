@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin | Global Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/admin/admin.css" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+</head>
+<body class="admin-body">
+
+<!-- ─── Login View ─────────────────────────────────────────── -->
+<div id="loginView" class="admin-login-wrap hidden">
+  <form id="loginForm" class="admin-login-card">
+    <div class="admin-logo">
+      <i class="admin-logo-icon">&#9875;</i>
+      <span>Global Logistics <strong>Admin</strong></span>
+    </div>
+    <h1>Sign in</h1>
+    <p class="admin-subtle">Enter the admin password to manage shipments.</p>
+    <div class="admin-form-group">
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" name="password" required autocomplete="current-password" />
+    </div>
+    <div id="loginError" class="admin-error hidden"></div>
+    <button type="submit" class="admin-btn admin-btn-primary admin-btn-full" id="loginBtn">Sign In</button>
+  </form>
+</div>
+
+<!-- ─── Dashboard View ─────────────────────────────────────── -->
+<div id="dashboardView" class="hidden">
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <div class="admin-logo">
+        <i class="admin-logo-icon">&#9875;</i>
+        <span>Global Logistics <strong>Admin</strong></span>
+      </div>
+      <div class="admin-header-actions">
+        <a href="/" class="admin-link" target="_blank" rel="noopener">View site</a>
+        <button id="logoutBtn" class="admin-btn admin-btn-outline">Log Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="admin-toolbar">
+      <div>
+        <h1>Shipments</h1>
+        <p class="admin-subtle">Create tracking numbers, update statuses, and manage delivery timelines.</p>
+      </div>
+      <button id="newShipmentBtn" class="admin-btn admin-btn-primary">+ New Shipment</button>
+    </div>
+
+    <div id="listMsg" class="admin-banner hidden"></div>
+
+    <div class="admin-table-wrap">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Tracking #</th>
+            <th>Status</th>
+            <th>Origin</th>
+            <th>Destination</th>
+            <th>Service</th>
+            <th>Est. Delivery</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="shipmentsTbody">
+          <tr><td colspan="7" class="admin-empty">Loading shipments…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<!-- ─── Shipment Editor Modal ──────────────────────────────── -->
+<div id="editorOverlay" class="admin-modal-overlay hidden">
+  <div class="admin-modal">
+    <div class="admin-modal-header">
+      <h2 id="editorTitle">New Shipment</h2>
+      <button id="editorClose" class="admin-modal-close" aria-label="Close">&times;</button>
+    </div>
+
+    <form id="shipmentForm" class="admin-modal-body">
+      <input type="hidden" id="f-trackingNumber" />
+
+      <div class="admin-form-row">
+        <div class="admin-form-group">
+          <label for="f-origin">Origin *</label>
+          <input type="text" id="f-origin" required placeholder="City, State, Country" />
+        </div>
+        <div class="admin-form-group">
+          <label for="f-destination">Destination *</label>
+          <input type="text" id="f-destination" required placeholder="City, Country" />
+        </div>
+      </div>
+
+      <div class="admin-form-row">
+        <div class="admin-form-group">
+          <label for="f-service">Service *</label>
+          <select id="f-service" required>
+            <option value="">Select service…</option>
+            <option>Air Freight</option>
+            <option>Ocean Freight</option>
+            <option>Ground Shipping</option>
+            <option>Express Courier</option>
+            <option>Customs Clearance</option>
+          </select>
+        </div>
+        <div class="admin-form-group">
+          <label for="f-statusCode">Status *</label>
+          <select id="f-statusCode" required>
+            <option value="pending">Pending Pickup</option>
+            <option value="in_transit">In Transit</option>
+            <option value="customs">Awaiting Customs</option>
+            <option value="delivered">Delivered</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="admin-form-row">
+        <div class="admin-form-group">
+          <label for="f-estimatedDelivery">Estimated Delivery</label>
+          <input type="date" id="f-estimatedDelivery" />
+        </div>
+        <div class="admin-form-group">
+          <label for="f-weight">Weight</label>
+          <input type="text" id="f-weight" placeholder="e.g. 45 kg" />
+        </div>
+      </div>
+
+      <div class="admin-form-row">
+        <div class="admin-form-group">
+          <label for="f-shipper">Shipper</label>
+          <input type="text" id="f-shipper" placeholder="Company or person shipping" />
+        </div>
+        <div class="admin-form-group">
+          <label for="f-recipient">Recipient</label>
+          <input type="text" id="f-recipient" placeholder="Who's receiving it" />
+        </div>
+      </div>
+
+      <div class="admin-form-group">
+        <label for="f-dimensions">Dimensions</label>
+        <input type="text" id="f-dimensions" placeholder="e.g. 60cm x 40cm x 30cm" />
+      </div>
+
+      <div class="admin-timeline-header">
+        <h3>Timeline</h3>
+        <button type="button" id="addTimelineRow" class="admin-btn admin-btn-outline admin-btn-sm">+ Add Event</button>
+      </div>
+      <div id="timelineRows" class="admin-timeline-rows"></div>
+
+      <div id="editorMsg" class="admin-banner hidden"></div>
+
+      <div class="admin-modal-footer">
+        <button type="button" id="deleteShipmentBtn" class="admin-btn admin-btn-danger hidden">Delete Shipment</button>
+        <div class="admin-modal-footer-right">
+          <button type="button" id="editorCancel" class="admin-btn admin-btn-outline">Cancel</button>
+          <button type="submit" class="admin-btn admin-btn-primary" id="saveShipmentBtn">Save Shipment</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>

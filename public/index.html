@@ -7,7 +7,7 @@
   <!-- ─── SEO Meta Tags ─────────────────────────────────────────── -->
   <title>Global Logistics | Reliable Shipping Solutions Worldwide</title>
   <meta name="description" content="Global Logistics delivers your cargo safely and on time. Air freight, ocean freight, ground shipping, and customs clearance services worldwide. Get a free quote today." />
-  <meta name="keywords" content="shipping, logistics, freight, air freight, ocean freight, ground shipping, customs clearance, cargo, worldwide shipping, Nigeria, international shipping" />
+  <meta name="keywords" content="shipping, logistics, freight, air freight, ocean freight, ground shipping, customs clearance, cargo, worldwide shipping, international shipping" />
   <meta name="author" content="Global Logistics" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.globallogistics.com/" />
@@ -34,13 +34,15 @@
     "name": "Global Logistics",
     "description": "Reliable Shipping Solutions Worldwide",
     "url": "https://www.globallogistics.com",
-    "telephone": "+1-234-567-890",
+    "telephone": "+1-305-555-0142",
     "email": "info@globallogistics.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "123 Logistics Avenue",
-      "addressLocality": "Lagos",
-      "addressCountry": "NG"
+      "streetAddress": "8400 Trade Center Drive, Suite 200",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "postalCode": "33126",
+      "addressCountry": "US"
     },
     "openingHours": "Mo-Fr 08:00-18:00",
     "sameAs": [
@@ -70,7 +72,14 @@
 </head>
 
 <body>
-<div id="language-switcher" style="position:fixed;top:15px;right:15px;z-index:9999"></div>
+<div id="language-switcher" class="lang-switcher">
+  <select id="langSelect" class="lang-select" aria-label="Choose language">
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="fr">Français</option>
+    <option value="de">Deutsch</option>
+  </select>
+</div>
 
 <!-- ══════════════════════════════════════════════════════════════
      TOP BAR
@@ -78,11 +87,11 @@
 <div class="topbar">
   <div class="container">
     <div class="topbar-left">
-      <a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (234) 567-890</a>
+      <a href="tel:+13055550142"><i class="fas fa-phone"></i> +1 (305) 555-0142</a>
       <a href="mailto:info@globallogistics.com"><i class="fas fa-envelope"></i> info@globallogistics.com</a>
     </div>
     <div class="topbar-right">
-      <span><i class="fas fa-clock"></i> Mon–Fri: 8:00AM – 6:00PM</span>
+      <span><i class="fas fa-clock"></i> <span data-i18n="topbar.hours">Mon–Fri: 8:00AM – 6:00PM</span></span>
       <div class="topbar-social">
         <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
         <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -107,15 +116,15 @@
 
     <nav role="navigation" aria-label="Main navigation">
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link active">Home</a></li>
-        <li><a href="#services" class="nav-link">Services</a></li>
-        <li><a href="#tracking" class="nav-link">Tracking</a></li>
-        <li><a href="#about" class="nav-link">About Us</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#home" class="nav-link active" data-i18n="nav.home">Home</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="#tracking" class="nav-link" data-i18n="nav.tracking">Tracking</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav.about">About Us</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
       </ul>
     </nav>
 
-    <a href="#quote" class="btn btn-primary nav-cta">Get a Quote</a>
+    <a href="#quote" class="btn btn-primary nav-cta" data-i18n="nav.quote">Get a Quote</a>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -125,12 +134,12 @@
 <!-- Mobile Nav -->
 <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation">
   <ul>
-    <li><a href="#home" class="nav-link">Home</a></li>
-    <li><a href="#services" class="nav-link">Services</a></li>
-    <li><a href="#tracking" class="nav-link">Tracking</a></li>
-    <li><a href="#about" class="nav-link">About Us</a></li>
-    <li><a href="#contact" class="nav-link">Contact</a></li>
-    <li><a href="#quote" class="btn btn-primary">Get a Quote</a></li>
+    <li><a href="#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+    <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+    <li><a href="#tracking" class="nav-link" data-i18n="nav.tracking">Tracking</a></li>
+    <li><a href="#about" class="nav-link" data-i18n="nav.about">About Us</a></li>
+    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+    <li><a href="#quote" class="btn btn-primary" data-i18n="nav.quote">Get a Quote</a></li>
   </ul>
 </div>
 
@@ -227,24 +236,24 @@
 
   <div class="container hero-content">
     <div class="hero-text" data-aos="fade-right">
-      <p class="hero-eyebrow"><i class="fas fa-shipping-fast"></i> Trusted by 5,000+ businesses worldwide</p>
+      <p class="hero-eyebrow"><i class="fas fa-shipping-fast"></i> <span data-i18n="hero.eyebrow">Trusted by 5,000+ businesses worldwide</span></p>
       <h1 id="hero-headline">
-        Reliable Shipping<br>
-        <span class="text-accent">Solutions Worldwide</span>
+        <span data-i18n="hero.title1">Reliable Shipping</span><br>
+        <span class="text-accent" data-i18n="hero.title2">Solutions Worldwide</span>
       </h1>
-      <p class="hero-subtitle">Delivering your cargo safely &amp; on time — by air, sea, or land. One partner for all your global logistics needs.</p>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Delivering your cargo safely &amp; on time — by air, sea, or land. One partner for all your global logistics needs.</p>
       <div class="hero-actions">
-        <a href="#quote" class="btn btn-primary btn-lg">Get a Free Quote</a>
-        <a href="#tracking" class="btn btn-outline btn-lg">Track Shipment</a>
+        <a href="#quote" class="btn btn-primary btn-lg" data-i18n="hero.ctaQuote">Get a Free Quote</a>
+        <a href="#tracking" class="btn btn-outline btn-lg" data-i18n="hero.ctaTrack">Track Shipment</a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><strong>50+</strong><span>Countries</span></div>
+        <div class="stat"><strong>50+</strong><span data-i18n="hero.statCountries">Countries</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><strong>5K+</strong><span>Clients</span></div>
+        <div class="stat"><strong>5K+</strong><span data-i18n="hero.statClients">Clients</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><strong>99.8%</strong><span>On-Time Rate</span></div>
+        <div class="stat"><strong>99.8%</strong><span data-i18n="hero.statOnTime">On-Time Rate</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><strong>24/7</strong><span>Support</span></div>
+        <div class="stat"><strong>24/7</strong><span data-i18n="hero.statSupport">Support</span></div>
       </div>
     </div>
   </div>
@@ -254,8 +263,8 @@
     <div class="container">
       <form class="hero-track-form" id="heroTrackForm">
         <i class="fas fa-search-location"></i>
-        <input type="text" name="trackingNumber" placeholder="Enter tracking number (e.g. GL123456)" aria-label="Tracking number" />
-        <button type="submit" class="btn btn-accent">Track Now</button>
+        <input type="text" name="trackingNumber" data-i18n-placeholder="hero.trackPlaceholder" placeholder="Enter tracking number (e.g. GL123456)" aria-label="Tracking number" />
+        <button type="submit" class="btn btn-accent" data-i18n="hero.trackButton">Track Now</button>
       </form>
     </div>
   </div>
@@ -267,9 +276,9 @@
 <section id="services" class="section" aria-labelledby="services-heading">
   <div class="container">
     <div class="section-header">
-      <span class="section-eyebrow">What We Offer</span>
-      <h2 id="services-heading">Comprehensive Logistics Solutions</h2>
-      <p>From door-to-door freight forwarding to complex supply chain management — we handle it all with precision and care.</p>
+      <span class="section-eyebrow" data-i18n="services.eyebrow">What We Offer</span>
+      <h2 id="services-heading" data-i18n="services.heading">Comprehensive Logistics Solutions</h2>
+      <p data-i18n="services.intro">From door-to-door freight forwarding to complex supply chain management — we handle it all with precision and care.</p>
     </div>
 
     <div class="services-grid">
@@ -277,84 +286,84 @@
         <div class="service-icon" aria-hidden="true">
           <i class="fas fa-plane-departure"></i>
         </div>
-        <h3>Air Freight</h3>
-        <p>Fast and reliable air cargo services connecting major airports worldwide. Priority handling for time-sensitive shipments.</p>
+        <h3 data-i18n="services.air.title">Air Freight</h3>
+        <p data-i18n="services.air.desc">Fast and reliable air cargo services connecting major airports worldwide. Priority handling for time-sensitive shipments.</p>
         <ul class="service-features">
-          <li><i class="fas fa-check"></i> Express delivery options</li>
-          <li><i class="fas fa-check"></i> Temperature-controlled cargo</li>
-          <li><i class="fas fa-check"></i> Dangerous goods certified</li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.air.f1">Express delivery options</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.air.f2">Temperature-controlled cargo</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.air.f3">Dangerous goods certified</span></li>
         </ul>
-        <a href="#quote" class="service-link">Request Air Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="#quote" class="service-link"><span data-i18n="services.air.link">Request Air Quote</span> <i class="fas fa-arrow-right"></i></a>
       </article>
 
       <article class="service-card" tabindex="0">
         <div class="service-icon" aria-hidden="true">
           <i class="fas fa-ship"></i>
         </div>
-        <h3>Ocean Freight</h3>
-        <p>Cost-effective sea freight solutions — FCL and LCL containers for large cargo moving across oceans worldwide.</p>
+        <h3 data-i18n="services.ocean.title">Ocean Freight</h3>
+        <p data-i18n="services.ocean.desc">Cost-effective sea freight solutions — FCL and LCL containers for large cargo moving across oceans worldwide.</p>
         <ul class="service-features">
-          <li><i class="fas fa-check"></i> FCL & LCL options</li>
-          <li><i class="fas fa-check"></i> Port-to-port & door-to-door</li>
-          <li><i class="fas fa-check"></i> Oversized cargo specialists</li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.ocean.f1">FCL & LCL options</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.ocean.f2">Port-to-port & door-to-door</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.ocean.f3">Oversized cargo specialists</span></li>
         </ul>
-        <a href="#quote" class="service-link">Request Sea Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="#quote" class="service-link"><span data-i18n="services.ocean.link">Request Sea Quote</span> <i class="fas fa-arrow-right"></i></a>
       </article>
 
       <article class="service-card" tabindex="0">
         <div class="service-icon" aria-hidden="true">
           <i class="fas fa-truck"></i>
         </div>
-        <h3>Ground Shipping</h3>
-        <p>Efficient road and rail freight for domestic and cross-border deliveries with real-time tracking and last-mile coverage.</p>
+        <h3 data-i18n="services.ground.title">Ground Shipping</h3>
+        <p data-i18n="services.ground.desc">Efficient road and rail freight for domestic and cross-border deliveries with real-time tracking and last-mile coverage.</p>
         <ul class="service-features">
-          <li><i class="fas fa-check"></i> Same-day local delivery</li>
-          <li><i class="fas fa-check"></i> Cross-border trucking</li>
-          <li><i class="fas fa-check"></i> Real-time GPS tracking</li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.ground.f1">Same-day local delivery</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.ground.f2">Cross-border trucking</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.ground.f3">Real-time GPS tracking</span></li>
         </ul>
-        <a href="#quote" class="service-link">Request Road Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="#quote" class="service-link"><span data-i18n="services.ground.link">Request Road Quote</span> <i class="fas fa-arrow-right"></i></a>
       </article>
 
       <article class="service-card" tabindex="0">
         <div class="service-icon" aria-hidden="true">
           <i class="fas fa-file-invoice"></i>
         </div>
-        <h3>Customs Clearance</h3>
-        <p>Expert customs brokerage ensuring smooth, compliant passage of your goods through international borders without delays.</p>
+        <h3 data-i18n="services.customs.title">Customs Clearance</h3>
+        <p data-i18n="services.customs.desc">Expert customs brokerage ensuring smooth, compliant passage of your goods through international borders without delays.</p>
         <ul class="service-features">
-          <li><i class="fas fa-check"></i> Import & export permits</li>
-          <li><i class="fas fa-check"></i> HS code classification</li>
-          <li><i class="fas fa-check"></i> Duty optimization</li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.customs.f1">Import & export permits</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.customs.f2">HS code classification</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.customs.f3">Duty optimization</span></li>
         </ul>
-        <a href="#quote" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        <a href="#quote" class="service-link"><span data-i18n="services.customs.link">Learn More</span> <i class="fas fa-arrow-right"></i></a>
       </article>
 
       <article class="service-card" tabindex="0">
         <div class="service-icon" aria-hidden="true">
           <i class="fas fa-warehouse"></i>
         </div>
-        <h3>Warehousing</h3>
-        <p>Secure, modern warehousing facilities with inventory management, order fulfillment, and distribution services.</p>
+        <h3 data-i18n="services.warehousing.title">Warehousing</h3>
+        <p data-i18n="services.warehousing.desc">Secure, modern warehousing facilities with inventory management, order fulfillment, and distribution services.</p>
         <ul class="service-features">
-          <li><i class="fas fa-check"></i> Climate-controlled storage</li>
-          <li><i class="fas fa-check"></i> Inventory management system</li>
-          <li><i class="fas fa-check"></i> Pick, pack & fulfillment</li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.warehousing.f1">Climate-controlled storage</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.warehousing.f2">Inventory management system</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.warehousing.f3">Pick, pack & fulfillment</span></li>
         </ul>
-        <a href="#quote" class="service-link">Explore Storage <i class="fas fa-arrow-right"></i></a>
+        <a href="#quote" class="service-link"><span data-i18n="services.warehousing.link">Explore Storage</span> <i class="fas fa-arrow-right"></i></a>
       </article>
 
       <article class="service-card" tabindex="0">
         <div class="service-icon" aria-hidden="true">
           <i class="fas fa-cogs"></i>
         </div>
-        <h3>Supply Chain</h3>
-        <p>End-to-end supply chain visibility and management solutions designed to streamline your operations and reduce costs.</p>
+        <h3 data-i18n="services.supplychain.title">Supply Chain</h3>
+        <p data-i18n="services.supplychain.desc">End-to-end supply chain visibility and management solutions designed to streamline your operations and reduce costs.</p>
         <ul class="service-features">
-          <li><i class="fas fa-check"></i> Vendor management</li>
-          <li><i class="fas fa-check"></i> Procurement solutions</li>
-          <li><i class="fas fa-check"></i> Analytics & reporting</li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.supplychain.f1">Vendor management</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.supplychain.f2">Procurement solutions</span></li>
+          <li><i class="fas fa-check"></i> <span data-i18n="services.supplychain.f3">Analytics & reporting</span></li>
         </ul>
-        <a href="#quote" class="service-link">Discuss Needs <i class="fas fa-arrow-right"></i></a>
+        <a href="#quote" class="service-link"><span data-i18n="services.supplychain.link">Discuss Needs</span> <i class="fas fa-arrow-right"></i></a>
       </article>
     </div>
   </div>
@@ -368,24 +377,25 @@
     <div class="tracking-layout">
       <div class="tracking-form-col">
         <div class="section-header text-left">
-          <span class="section-eyebrow">Real-Time Tracking</span>
-          <h2 id="tracking-heading">Track Your Shipment</h2>
-          <p>Get instant, real-time updates on your cargo's location and delivery status.</p>
+          <span class="section-eyebrow" data-i18n="tracking.eyebrow">Real-Time Tracking</span>
+          <h2 id="tracking-heading" data-i18n="tracking.heading">Track Your Shipment</h2>
+          <p data-i18n="tracking.subtitle">Get instant, real-time updates on your cargo's location and delivery status.</p>
         </div>
 
         <form class="track-form" id="trackForm">
           <div class="track-input-group">
             <label for="trackingInput" class="sr-only">Tracking Number</label>
             <input type="text" id="trackingInput" name="trackingNumber"
+              data-i18n-placeholder="tracking.placeholder"
               placeholder="Enter tracking number (e.g. GL123456)"
               aria-label="Tracking number" autocomplete="off" />
             <button type="submit" class="btn btn-primary">
-              <i class="fas fa-search"></i> Track
+              <i class="fas fa-search"></i> <span data-i18n="tracking.button">Track</span>
             </button>
           </div>
           <p class="track-demo-hint">
             <i class="fas fa-info-circle"></i>
-            Demo numbers: <button type="button" class="demo-num" data-num="GL123456">GL123456</button>,
+            <span data-i18n="tracking.demoHint">Demo numbers:</span> <button type="button" class="demo-num" data-num="GL123456">GL123456</button>,
             <button type="button" class="demo-num" data-num="GL789012">GL789012</button>,
             <button type="button" class="demo-num" data-num="GL345678">GL345678</button>
           </p>
@@ -400,29 +410,29 @@
           <div class="t-feature">
             <div class="t-icon"><i class="fas fa-globe"></i></div>
             <div>
-              <h4>Global Reach</h4>
-              <p>Track shipments across 50+ countries in real time.</p>
+              <h4 data-i18n="tracking.featGlobalTitle">Global Reach</h4>
+              <p data-i18n="tracking.featGlobalDesc">Track shipments across 50+ countries in real time.</p>
             </div>
           </div>
           <div class="t-feature">
             <div class="t-icon"><i class="fas fa-shield-alt"></i></div>
             <div>
-              <h4>Trusted & Secure</h4>
-              <p>Your cargo data is protected with enterprise-grade security.</p>
+              <h4 data-i18n="tracking.featTrustTitle">Trusted & Secure</h4>
+              <p data-i18n="tracking.featTrustDesc">Your cargo data is protected with enterprise-grade security.</p>
             </div>
           </div>
           <div class="t-feature">
             <div class="t-icon"><i class="fas fa-headset"></i></div>
             <div>
-              <h4>24/7 Support</h4>
-              <p>Our support team is available around the clock to assist you.</p>
+              <h4 data-i18n="tracking.featSupportTitle">24/7 Support</h4>
+              <p data-i18n="tracking.featSupportDesc">Our support team is available around the clock to assist you.</p>
             </div>
           </div>
           <div class="t-feature">
             <div class="t-icon"><i class="fas fa-bell"></i></div>
             <div>
-              <h4>Instant Alerts</h4>
-              <p>SMS and email notifications at every shipment milestone.</p>
+              <h4 data-i18n="tracking.featAlertsTitle">Instant Alerts</h4>
+              <p data-i18n="tracking.featAlertsDesc">SMS and email notifications at every shipment milestone.</p>
             </div>
           </div>
         </div>
@@ -437,35 +447,35 @@
 <section class="section why-us" aria-labelledby="why-heading">
   <div class="container">
     <div class="section-header">
-      <span class="section-eyebrow">Our Advantages</span>
-      <h2 id="why-heading">Why Choose Global Logistics?</h2>
-      <p>Thousands of businesses trust us with their most critical shipments. Here's why.</p>
+      <span class="section-eyebrow" data-i18n="why.eyebrow">Our Advantages</span>
+      <h2 id="why-heading" data-i18n="why.heading">Why Choose Global Logistics?</h2>
+      <p data-i18n="why.subtitle">Thousands of businesses trust us with their most critical shipments. Here's why.</p>
     </div>
 
     <div class="why-grid">
       <div class="why-card">
         <div class="why-number">01</div>
         <i class="fas fa-clock why-icon"></i>
-        <h3>On-Time Delivery</h3>
-        <p>99.8% on-time delivery rate backed by a money-back guarantee. We don't just promise, we deliver.</p>
+        <h3 data-i18n="why.c1title">On-Time Delivery</h3>
+        <p data-i18n="why.c1desc">99.8% on-time delivery rate backed by a money-back guarantee. We don't just promise, we deliver.</p>
       </div>
       <div class="why-card">
         <div class="why-number">02</div>
         <i class="fas fa-map-marked-alt why-icon"></i>
-        <h3>Global Coverage</h3>
-        <p>Operations in 50+ countries with a vast network of carriers, agents, and partners worldwide.</p>
+        <h3 data-i18n="why.c2title">Global Coverage</h3>
+        <p data-i18n="why.c2desc">Operations in 50+ countries with a vast network of carriers, agents, and partners worldwide.</p>
       </div>
       <div class="why-card">
         <div class="why-number">03</div>
         <i class="fas fa-lock why-icon"></i>
-        <h3>Cargo Insurance</h3>
-        <p>Full cargo insurance options available to protect your goods through every mile of the journey.</p>
+        <h3 data-i18n="why.c3title">Cargo Insurance</h3>
+        <p data-i18n="why.c3desc">Full cargo insurance options available to protect your goods through every mile of the journey.</p>
       </div>
       <div class="why-card">
         <div class="why-number">04</div>
         <i class="fas fa-dollar-sign why-icon"></i>
-        <h3>Competitive Pricing</h3>
-        <p>Transparent, competitive rates with no hidden fees. Volume discounts available for regular shippers.</p>
+        <h3 data-i18n="why.c4title">Competitive Pricing</h3>
+        <p data-i18n="why.c4desc">Transparent, competitive rates with no hidden fees. Volume discounts available for regular shippers.</p>
       </div>
     </div>
   </div>
@@ -478,19 +488,19 @@
   <div class="container stats-grid">
     <div class="stat-item">
       <strong class="count" data-target="5000">0</strong><span>+</span>
-      <p>Happy Clients</p>
+      <p data-i18n="stats.clients">Happy Clients</p>
     </div>
     <div class="stat-item">
       <strong class="count" data-target="50">0</strong><span>+</span>
-      <p>Countries Served</p>
+      <p data-i18n="stats.countries">Countries Served</p>
     </div>
     <div class="stat-item">
       <strong class="count" data-target="120000">0</strong><span>+</span>
-      <p>Shipments Delivered</p>
+      <p data-i18n="stats.shipments">Shipments Delivered</p>
     </div>
     <div class="stat-item">
       <strong class="count" data-target="15">0</strong><span>+</span>
-      <p>Years of Experience</p>
+      <p data-i18n="stats.years">Years of Experience</p>
     </div>
   </div>
 </div>
@@ -543,37 +553,37 @@
         <i class="fas fa-award"></i>
         <div>
           <strong>ISO 9001:2015</strong>
-          <span>Certified</span>
+          <span data-i18n="about.badgeSub">Certified</span>
         </div>
       </div>
     </div>
 
     <div class="about-content">
-      <span class="section-eyebrow">About Us</span>
-      <h2 id="about-heading">15+ Years Moving the World's Cargo</h2>
-      <p>Global Logistics was founded with a single mission: to make international shipping simple, reliable, and affordable for businesses of all sizes. From a small freight brokerage, we've grown into a full-service logistics provider with operations across five continents.</p>
-      <p>Our team of certified freight specialists, customs brokers, and logistics professionals work 24/7 to ensure your goods move seamlessly from origin to destination — with full transparency and zero surprises.</p>
+      <span class="section-eyebrow" data-i18n="about.eyebrow">About Us</span>
+      <h2 id="about-heading" data-i18n="about.heading">15+ Years Moving the World's Cargo</h2>
+      <p data-i18n="about.p1">Global Logistics was founded with a single mission: to make international shipping simple, reliable, and affordable for businesses of all sizes. From a small freight brokerage, we've grown into a full-service logistics provider with operations across five continents.</p>
+      <p data-i18n="about.p2">Our team of certified freight specialists, customs brokers, and logistics professionals work 24/7 to ensure your goods move seamlessly from origin to destination — with full transparency and zero surprises.</p>
 
       <div class="about-points">
         <div class="about-point">
           <i class="fas fa-check-circle"></i>
-          <span>IATA & FIATA certified freight professionals</span>
+          <span data-i18n="about.point1">IATA & FIATA certified freight professionals</span>
         </div>
         <div class="about-point">
           <i class="fas fa-check-circle"></i>
-          <span>Authorized Economic Operator (AEO) status</span>
+          <span data-i18n="about.point2">Authorized Economic Operator (AEO) status</span>
         </div>
         <div class="about-point">
           <i class="fas fa-check-circle"></i>
-          <span>ISO 9001:2015 quality management certified</span>
+          <span data-i18n="about.point3">ISO 9001:2015 quality management certified</span>
         </div>
         <div class="about-point">
           <i class="fas fa-check-circle"></i>
-          <span>Member of FONASBA and WCA Family</span>
+          <span data-i18n="about.point4">Member of FONASBA and WCA Family</span>
         </div>
       </div>
 
-      <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      <a href="#contact" class="btn btn-primary" data-i18n="about.cta">Get in Touch</a>
     </div>
   </div>
 </section>
@@ -584,43 +594,43 @@
 <section class="section section-alt testimonials" aria-labelledby="testimonials-heading">
   <div class="container">
     <div class="section-header">
-      <span class="section-eyebrow">Client Reviews</span>
-      <h2 id="testimonials-heading">What Our Clients Say</h2>
+      <span class="section-eyebrow" data-i18n="testimonials.eyebrow">Client Reviews</span>
+      <h2 id="testimonials-heading" data-i18n="testimonials.heading">What Our Clients Say</h2>
     </div>
 
     <div class="testimonials-grid">
       <blockquote class="testimonial-card">
         <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>"Global Logistics handled our cross-continent shipment with exceptional care. The real-time tracking kept us informed every step of the way. Highly recommended!"</p>
+        <p data-i18n="testimonials.t1quote">"Global Logistics handled our cross-continent shipment with exceptional care. The real-time tracking kept us informed every step of the way. Highly recommended!"</p>
         <footer>
-          <div class="client-avatar">AM</div>
+          <div class="client-avatar">SM</div>
           <div>
-            <cite>Amaka Nwosu</cite>
-            <span>CEO, Nwosu Exports Ltd</span>
+            <cite>Sarah Mitchell</cite>
+            <span>CEO, Mitchell Import Co.</span>
           </div>
         </footer>
       </blockquote>
 
       <blockquote class="testimonial-card">
         <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>"We've been using Global Logistics for our imports from Asia for 3 years. Their customs clearance team saves us so much time and avoids costly delays at the port."</p>
+        <p data-i18n="testimonials.t2quote">"We've been using Global Logistics for our imports from Asia for 3 years. Their customs clearance team saves us so much time and avoids costly delays at the port."</p>
         <footer>
-          <div class="client-avatar">BO</div>
+          <div class="client-avatar">JR</div>
           <div>
-            <cite>Babatunde Okafor</cite>
-            <span>Supply Chain Director, TechHub Nigeria</span>
+            <cite>James Reynolds</cite>
+            <span>Supply Chain Director, TechHub Solutions</span>
           </div>
         </footer>
       </blockquote>
 
       <blockquote class="testimonial-card">
         <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>"Fast, professional, and transparent pricing. Our air freight from Lagos to London arrived a day early. Their support team is always reachable, even on weekends."</p>
+        <p data-i18n="testimonials.t3quote">"Fast, professional, and transparent pricing. Our air freight from Miami to London arrived a day early. Their support team is always reachable, even on weekends."</p>
         <footer>
-          <div class="client-avatar">FI</div>
+          <div class="client-avatar">EC</div>
           <div>
-            <cite>Fatima Ibrahim</cite>
-            <span>Operations Manager, Sahara Commodities</span>
+            <cite>Emily Carter</cite>
+            <span>Operations Manager, Atlas Commodities</span>
           </div>
         </footer>
       </blockquote>
@@ -634,73 +644,73 @@
 <section id="quote" class="section quote-section" aria-labelledby="quote-heading">
   <div class="container">
     <div class="section-header">
-      <span class="section-eyebrow">Free Estimate</span>
-      <h2 id="quote-heading">Get a Shipping Quote</h2>
-      <p>Fill in your shipment details and our team will provide a competitive quote within 2 hours.</p>
+      <span class="section-eyebrow" data-i18n="quote.eyebrow">Free Estimate</span>
+      <h2 id="quote-heading" data-i18n="quote.heading">Get a Shipping Quote</h2>
+      <p data-i18n="quote.subtitle">Fill in your shipment details and our team will provide a competitive quote within 2 hours.</p>
     </div>
 
     <form class="quote-form" id="quoteForm" novalidate>
       <div class="form-row">
         <div class="form-group">
-          <label for="q-name">Full Name *</label>
+          <label for="q-name" data-i18n="quote.nameLabel">Full Name *</label>
           <input type="text" id="q-name" name="name" required placeholder="John Doe" />
           <span class="field-error" id="q-name-err"></span>
         </div>
         <div class="form-group">
-          <label for="q-email">Email Address *</label>
+          <label for="q-email" data-i18n="quote.emailLabel">Email Address *</label>
           <input type="email" id="q-email" name="email" required placeholder="john@company.com" />
           <span class="field-error" id="q-email-err"></span>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label for="q-phone">Phone Number *</label>
-          <input type="tel" id="q-phone" name="phone" required placeholder="+234 800 000 0000" />
+          <label for="q-phone" data-i18n="quote.phoneLabel">Phone Number *</label>
+          <input type="tel" id="q-phone" name="phone" required placeholder="+1 (555) 000-0000" />
           <span class="field-error" id="q-phone-err"></span>
         </div>
         <div class="form-group">
-          <label for="q-type">Shipment Type *</label>
+          <label for="q-type" data-i18n="quote.typeLabel">Shipment Type *</label>
           <select id="q-type" name="shipmentType" required>
-            <option value="">Select service...</option>
-            <option value="Air Freight">Air Freight</option>
-            <option value="Ocean Freight - FCL">Ocean Freight (FCL)</option>
-            <option value="Ocean Freight - LCL">Ocean Freight (LCL)</option>
-            <option value="Ground Shipping">Ground Shipping</option>
-            <option value="Express Courier">Express Courier</option>
-            <option value="Customs Clearance">Customs Clearance Only</option>
+            <option value="" data-i18n="quote.selectService">Select service...</option>
+            <option value="Air Freight" data-i18n="services.air.title">Air Freight</option>
+            <option value="Ocean Freight - FCL" data-i18n="quote.oceanFCL">Ocean Freight (FCL)</option>
+            <option value="Ocean Freight - LCL" data-i18n="quote.oceanLCL">Ocean Freight (LCL)</option>
+            <option value="Ground Shipping" data-i18n="services.ground.title">Ground Shipping</option>
+            <option value="Express Courier" data-i18n="quote.expressCourier">Express Courier</option>
+            <option value="Customs Clearance" data-i18n="services.customs.title">Customs Clearance Only</option>
           </select>
           <span class="field-error" id="q-type-err"></span>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label for="q-origin">Origin *</label>
+          <label for="q-origin" data-i18n="quote.originLabel">Origin *</label>
           <input type="text" id="q-origin" name="origin" required placeholder="City, Country" />
           <span class="field-error" id="q-origin-err"></span>
         </div>
         <div class="form-group">
-          <label for="q-dest">Destination *</label>
+          <label for="q-dest" data-i18n="quote.destLabel">Destination *</label>
           <input type="text" id="q-dest" name="destination" required placeholder="City, Country" />
           <span class="field-error" id="q-dest-err"></span>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label for="q-weight">Estimated Weight *</label>
+          <label for="q-weight" data-i18n="quote.weightLabel">Estimated Weight *</label>
           <input type="text" id="q-weight" name="weight" required placeholder="e.g. 500 kg or 2 tons" />
           <span class="field-error" id="q-weight-err"></span>
         </div>
         <div class="form-group">
-          <label for="q-desc">Cargo Description</label>
-          <input type="text" id="q-desc" name="description" placeholder="Type of goods (e.g. electronics, textiles)" />
+          <label for="q-desc" data-i18n="quote.descLabel">Cargo Description</label>
+          <input type="text" id="q-desc" name="description" data-i18n-placeholder="quote.descPlaceholder" placeholder="Type of goods (e.g. electronics, textiles)" />
         </div>
       </div>
 
       <div id="quoteMsg" class="form-message hidden" role="alert"></div>
 
       <button type="submit" class="btn btn-primary btn-lg btn-full" id="quoteBtn">
-        <span class="btn-text"><i class="fas fa-paper-plane"></i> Submit Quote Request</span>
-        <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Submitting...</span>
+        <span class="btn-text"><i class="fas fa-paper-plane"></i> <span data-i18n="quote.submit">Submit Quote Request</span></span>
+        <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> <span data-i18n="quote.submitting">Submitting...</span></span>
       </button>
     </form>
   </div>
@@ -713,37 +723,37 @@
   <div class="container">
     <div class="contact-layout">
       <div class="contact-info">
-        <span class="section-eyebrow">Get In Touch</span>
-        <h2 id="contact-heading">Contact Us</h2>
-        <p>Have a question or need a custom solution? Our logistics experts are ready to help.</p>
+        <span class="section-eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
+        <h2 id="contact-heading" data-i18n="contact.heading">Contact Us</h2>
+        <p data-i18n="contact.subtitle">Have a question or need a custom solution? Our logistics experts are ready to help.</p>
 
         <div class="contact-items">
           <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
             <div>
-              <h4>Head Office</h4>
-              <p>123 Logistics Avenue, Victoria Island<br>Lagos, Nigeria</p>
+              <h4 data-i18n="contact.officeTitle">Head Office</h4>
+              <p>8400 Trade Center Drive, Suite 200<br>Miami, FL 33126, USA</p>
             </div>
           </div>
           <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
             <div>
-              <h4>Phone</h4>
-              <p><a href="tel:+2341234567890">+234 (123) 456-7890</a><br><a href="tel:+2348001234567">+234 800 123 4567</a></p>
+              <h4 data-i18n="contact.phoneTitle">Phone</h4>
+              <p><a href="tel:+13055550142">+1 (305) 555-0142</a><br><a href="tel:+18005550199">+1 (800) 555-0199</a></p>
             </div>
           </div>
           <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-envelope"></i></div>
             <div>
-              <h4>Email</h4>
+              <h4 data-i18n="contact.emailTitle">Email</h4>
               <p><a href="mailto:info@globallogistics.com">info@globallogistics.com</a><br><a href="mailto:support@globallogistics.com">support@globallogistics.com</a></p>
             </div>
           </div>
           <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-clock"></i></div>
             <div>
-              <h4>Business Hours</h4>
-              <p>Monday – Friday: 8:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 2:00 PM</p>
+              <h4 data-i18n="contact.hoursTitle">Business Hours</h4>
+              <p data-i18n-html="contact.hoursValue">Monday – Friday: 8:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 2:00 PM</p>
             </div>
           </div>
         </div>
@@ -761,47 +771,47 @@
         <form class="contact-form" id="contactForm" novalidate>
           <div class="form-row">
             <div class="form-group">
-              <label for="c-name">Full Name *</label>
+              <label for="c-name" data-i18n="contact.formName">Full Name *</label>
               <input type="text" id="c-name" name="name" required placeholder="Your full name" />
               <span class="field-error" id="c-name-err"></span>
             </div>
             <div class="form-group">
-              <label for="c-email">Email Address *</label>
+              <label for="c-email" data-i18n="contact.formEmail">Email Address *</label>
               <input type="email" id="c-email" name="email" required placeholder="your@email.com" />
               <span class="field-error" id="c-email-err"></span>
             </div>
           </div>
           <div class="form-row">
             <div class="form-group">
-              <label for="c-phone">Phone Number</label>
-              <input type="tel" id="c-phone" name="phone" placeholder="+234 800 000 0000" />
+              <label for="c-phone" data-i18n="contact.formPhone">Phone Number</label>
+              <input type="tel" id="c-phone" name="phone" placeholder="+1 (555) 000-0000" />
             </div>
             <div class="form-group">
-              <label for="c-service">Service Interested In *</label>
+              <label for="c-service" data-i18n="contact.formService">Service Interested In *</label>
               <select id="c-service" name="service" required>
-                <option value="">Select a service...</option>
-                <option>Air Freight</option>
-                <option>Ocean Freight</option>
-                <option>Ground Shipping</option>
-                <option>Customs Clearance</option>
-                <option>Warehousing</option>
-                <option>Supply Chain</option>
-                <option>General Inquiry</option>
+                <option value="" data-i18n="contact.selectService">Select a service...</option>
+                <option data-i18n="services.air.title">Air Freight</option>
+                <option data-i18n="services.ocean.title">Ocean Freight</option>
+                <option data-i18n="services.ground.title">Ground Shipping</option>
+                <option data-i18n="services.customs.title">Customs Clearance</option>
+                <option data-i18n="services.warehousing.title">Warehousing</option>
+                <option data-i18n="services.supplychain.title">Supply Chain</option>
+                <option data-i18n="contact.generalInquiry">General Inquiry</option>
               </select>
               <span class="field-error" id="c-service-err"></span>
             </div>
           </div>
           <div class="form-group">
-            <label for="c-message">Message *</label>
-            <textarea id="c-message" name="message" rows="5" required placeholder="Tell us about your shipment or inquiry..."></textarea>
+            <label for="c-message" data-i18n="contact.formMessage">Message *</label>
+            <textarea id="c-message" name="message" rows="5" required data-i18n-placeholder="contact.formMessagePlaceholder" placeholder="Tell us about your shipment or inquiry..."></textarea>
             <span class="field-error" id="c-message-err"></span>
           </div>
 
           <div id="contactMsg" class="form-message hidden" role="alert"></div>
 
           <button type="submit" class="btn btn-primary btn-lg btn-full" id="contactBtn">
-            <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
-            <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            <span class="btn-text"><i class="fas fa-paper-plane"></i> <span data-i18n="contact.submit">Send Message</span></span>
+            <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> <span data-i18n="contact.sending">Sending...</span></span>
           </button>
         </form>
       </div>
@@ -823,7 +833,7 @@
             <span class="logo-sub">Logistics</span>
           </div>
         </a>
-        <p>Reliable shipping solutions worldwide. Delivering your cargo safely and on time since 2009.</p>
+        <p data-i18n="footer.tagline">Reliable shipping solutions worldwide. Delivering your cargo safely and on time since 2009.</p>
         <div class="footer-social">
           <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
           <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -833,45 +843,45 @@
       </div>
 
       <div class="footer-col">
-        <h4>Services</h4>
+        <h4 data-i18n="footer.servicesTitle">Services</h4>
         <ul>
-          <li><a href="#services">Air Freight</a></li>
-          <li><a href="#services">Ocean Freight</a></li>
-          <li><a href="#services">Ground Shipping</a></li>
-          <li><a href="#services">Customs Clearance</a></li>
-          <li><a href="#services">Warehousing</a></li>
-          <li><a href="#services">Supply Chain</a></li>
+          <li><a href="#services" data-i18n="services.air.title">Air Freight</a></li>
+          <li><a href="#services" data-i18n="services.ocean.title">Ocean Freight</a></li>
+          <li><a href="#services" data-i18n="services.ground.title">Ground Shipping</a></li>
+          <li><a href="#services" data-i18n="services.customs.title">Customs Clearance</a></li>
+          <li><a href="#services" data-i18n="services.warehousing.title">Warehousing</a></li>
+          <li><a href="#services" data-i18n="services.supplychain.title">Supply Chain</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Company</h4>
+        <h4 data-i18n="footer.companyTitle">Company</h4>
         <ul>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#contact">Careers</a></li>
-          <li><a href="#contact">News &amp; Updates</a></li>
-          <li><a href="#contact">Partners</a></li>
-          <li><a href="#contact">CSR</a></li>
+          <li><a href="#about" data-i18n="footer.aboutUs">About Us</a></li>
+          <li><a href="#contact" data-i18n="footer.careers">Careers</a></li>
+          <li><a href="#contact" data-i18n="footer.news">News &amp; Updates</a></li>
+          <li><a href="#contact" data-i18n="footer.partners">Partners</a></li>
+          <li><a href="#contact" data-i18n="footer.csr">CSR</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Support</h4>
+        <h4 data-i18n="footer.supportTitle">Support</h4>
         <ul>
-          <li><a href="#tracking">Track Shipment</a></li>
-          <li><a href="#quote">Get a Quote</a></li>
-          <li><a href="#contact">Contact Support</a></li>
-          <li><a href="#contact">FAQs</a></li>
-          <li><a href="#contact">Claims</a></li>
+          <li><a href="#tracking" data-i18n="footer.trackShipment">Track Shipment</a></li>
+          <li><a href="#quote" data-i18n="nav.quote">Get a Quote</a></li>
+          <li><a href="#contact" data-i18n="footer.contactSupport">Contact Support</a></li>
+          <li><a href="#contact" data-i18n="footer.faqs">FAQs</a></li>
+          <li><a href="#contact" data-i18n="footer.claims">Claims</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Newsletter</h4>
-        <p style="font-size:0.9rem;margin-bottom:12px">Get shipping tips and industry updates delivered to your inbox.</p>
+        <h4 data-i18n="footer.newsletterTitle">Newsletter</h4>
+        <p style="font-size:0.9rem;margin-bottom:12px" data-i18n="footer.newsletterText">Get shipping tips and industry updates delivered to your inbox.</p>
         <form class="newsletter-form" id="newsletterForm">
-          <input type="email" name="email" placeholder="your@email.com" required aria-label="Newsletter email" />
-          <button type="submit" class="btn btn-accent">Subscribe</button>
+          <input type="email" name="email" data-i18n-placeholder="footer.newsletterPlaceholder" placeholder="your@email.com" required aria-label="Newsletter email" />
+          <button type="submit" class="btn btn-accent" data-i18n="footer.subscribe">Subscribe</button>
         </form>
         <div id="newsletterMsg" class="hidden" style="margin-top:8px;font-size:0.85rem;color:#4FC3F7"></div>
         <div class="footer-certifications">
@@ -886,11 +896,11 @@
 
   <div class="footer-bottom">
     <div class="container footer-bottom-inner">
-      <p>&copy; <span id="year"></span> Global Logistics. All rights reserved.</p>
+      <p><span data-i18n="footer.copyrightPrefix">&copy;</span> <span id="year"></span> Global Logistics. <span data-i18n="footer.rightsReserved">All rights reserved.</span></p>
       <div class="footer-legal">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Cookie Policy</a>
+        <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="#" data-i18n="footer.terms">Terms of Service</a>
+        <a href="#" data-i18n="footer.cookies">Cookie Policy</a>
       </div>
     </div>
   </div>
@@ -902,13 +912,7 @@
 </button>
 
 <!-- ─── Scripts ─────────────────────────────────────────────── -->
+<script src="/js/i18n.js"></script>
 <script src="/js/main.js"></script>
-
-<script>
-(function(){
- const root=document.getElementById('language-switcher');
- root.innerHTML='<select id="langSelect" class="form-select"><option>English</option><option>Français</option><option>Deutsch</option><option>Español</option><option>Italiano</option><option>Português</option><option>Nederlands</option><option>Polski</option></select>';
-})();
-</script>
 </body>
 </html>

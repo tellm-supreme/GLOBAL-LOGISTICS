@@ -1,0 +1,179 @@
+{
+  "GL123456": {
+    "trackingNumber": "GL123456",
+    "status": "In Transit",
+    "statusCode": "in_transit",
+    "origin": "Miami, FL, USA",
+    "destination": "London, United Kingdom",
+    "service": "Air Freight",
+    "estimatedDelivery": "2026-08-20",
+    "shipper": "Acme Corp",
+    "recipient": "John Smith",
+    "weight": "45 kg",
+    "dimensions": "60cm x 40cm x 30cm",
+    "timeline": [
+      {
+        "date": "2026-08-13 08:00",
+        "location": "Miami, FL, USA",
+        "event": "Shipment picked up",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-13 14:30",
+        "location": "Miami, FL, USA",
+        "event": "Customs clearance - Export",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-14 02:00",
+        "location": "Miami International Airport",
+        "event": "Departed origin facility",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-14 10:45",
+        "location": "Dubai, UAE",
+        "event": "Arrived at transit hub",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-15 06:00",
+        "location": "Dubai, UAE",
+        "event": "Departed transit hub",
+        "status": "current"
+      },
+      {
+        "date": "2026-08-17 09:00",
+        "location": "Heathrow Airport, London",
+        "event": "Arriving at destination facility",
+        "status": "pending"
+      },
+      {
+        "date": "2026-08-18 10:00",
+        "location": "London, UK",
+        "event": "Out for delivery",
+        "status": "pending"
+      },
+      {
+        "date": "2026-08-20 12:00",
+        "location": "London, UK",
+        "event": "Delivered",
+        "status": "pending"
+      }
+    ]
+  },
+  "GL789012": {
+    "trackingNumber": "GL789012",
+    "status": "Delivered",
+    "statusCode": "delivered",
+    "origin": "Newark, NJ, USA",
+    "destination": "Rotterdam, Netherlands",
+    "service": "Ocean Freight",
+    "estimatedDelivery": "2026-08-05",
+    "shipper": "Atlantic Exports LLC",
+    "recipient": "Jane Doe",
+    "weight": "2500 kg",
+    "dimensions": "240cm x 120cm x 120cm",
+    "timeline": [
+      {
+        "date": "2026-07-10 09:00",
+        "location": "Newark, NJ, USA",
+        "event": "Shipment picked up",
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-11 11:00",
+        "location": "Port of Newark-Elizabeth, NJ",
+        "event": "Arrived at port of origin",
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-12 08:00",
+        "location": "Port of Newark-Elizabeth, NJ",
+        "event": "Customs clearance - Export",
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-13 14:00",
+        "location": "Port of Newark-Elizabeth, NJ",
+        "event": "Vessel departed",
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-31 06:00",
+        "location": "Port of Rotterdam, Netherlands",
+        "event": "Arrived at destination port",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-02 09:00",
+        "location": "Port of Rotterdam, Netherlands",
+        "event": "Customs clearance - Import",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-04 08:00",
+        "location": "Rotterdam, Netherlands",
+        "event": "Out for delivery",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-05 14:22",
+        "location": "Rotterdam, Netherlands",
+        "event": "Delivered - Signed by J. DOE",
+        "status": "completed"
+      }
+    ]
+  },
+  "GL345678": {
+    "trackingNumber": "GL345678",
+    "status": "Awaiting Customs",
+    "statusCode": "customs",
+    "origin": "Chicago, IL, USA",
+    "destination": "Amsterdam, Netherlands",
+    "service": "Air Freight",
+    "estimatedDelivery": "2026-08-22",
+    "shipper": "Midwest Trading Co.",
+    "recipient": "Hans Mueller",
+    "weight": "120 kg",
+    "dimensions": "80cm x 60cm x 50cm",
+    "timeline": [
+      {
+        "date": "2026-08-12 10:00",
+        "location": "Chicago, IL, USA",
+        "event": "Shipment picked up",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-12 16:00",
+        "location": "Chicago, IL, USA",
+        "event": "Processing at origin facility",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-13 04:00",
+        "location": "O'Hare International Airport, Chicago",
+        "event": "Departed origin facility",
+        "status": "completed"
+      },
+      {
+        "date": "2026-08-13 22:00",
+        "location": "Schiphol Airport, Amsterdam",
+        "event": "Arrived - Awaiting customs inspection",
+        "status": "current"
+      },
+      {
+        "date": "2026-08-17 09:00",
+        "location": "Amsterdam, Netherlands",
+        "event": "Customs cleared - Out for delivery",
+        "status": "pending"
+      },
+      {
+        "date": "2026-08-22 12:00",
+        "location": "Amsterdam, Netherlands",
+        "event": "Delivered",
+        "status": "pending"
+      }
+    ]
+  }
+}

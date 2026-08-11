@@ -123,15 +123,17 @@ const setLoading = (btn, loading) => {
 };
 
 // ─── Utility: simple field validation ────────────────────────
+const t = (key, fallback) => (window.t ? window.t(key, fallback) : fallback);
+
 const validateField = (input, errEl) => {
   const val = input.value.trim();
   if (input.required && !val) {
-    errEl.textContent = 'This field is required.';
+    errEl.textContent = t('js.requiredField', 'This field is required.');
     input.classList.add('input-error');
     return false;
   }
   if (input.type === 'email' && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
-    errEl.textContent = 'Please enter a valid email address.';
+    errEl.textContent = t('js.invalidEmail', 'Please enter a valid email address.');
     input.classList.add('input-error');
     return false;
   }
@@ -148,9 +150,10 @@ document.head.appendChild(style);
 // ─── TRACKING ─────────────────────────────────────────────────
 const renderTrackResult = (data) => {
   const statusLabels = {
-    in_transit: 'In Transit',
-    delivered: 'Delivered',
-    customs: 'Awaiting Customs'
+    in_transit: t('js.statusInTransit', 'In Transit'),
+    delivered: t('js.statusDelivered', 'Delivered'),
+    customs: t('js.statusCustoms', 'Awaiting Customs'),
+    pending: t('js.statusPending', 'Pending Pickup')
   };
 
   const timelineHTML = data.timeline.map(item => `
@@ -165,21 +168,21 @@ const renderTrackResult = (data) => {
 
   return `
     <div class="track-header">
-      <h3><i class="fas fa-box"></i> Shipment #${data.trackingNumber}</h3>
+      <h3><i class="fas fa-box"></i> ${t('js.shipmentHash', 'Shipment #')}${data.trackingNumber}</h3>
       <span class="track-status-badge status-${data.statusCode}">
         <i class="fas fa-circle" style="font-size:0.6rem"></i> ${statusLabels[data.statusCode] || data.status}
       </span>
     </div>
     <div class="track-meta">
-      <div class="track-meta-item"><div class="label">Origin</div><div class="value">${data.origin}</div></div>
-      <div class="track-meta-item"><div class="label">Destination</div><div class="value">${data.destination}</div></div>
-      <div class="track-meta-item"><div class="label">Service</div><div class="value">${data.service}</div></div>
-      <div class="track-meta-item"><div class="label">Est. Delivery</div><div class="value">${data.estimatedDelivery}</div></div>
-      <div class="track-meta-item"><div class="label">Weight</div><div class="value">${data.weight}</div></div>
-      <div class="track-meta-item"><div class="label">Dimensions</div><div class="value">${data.dimensions}</div></div>
+      <div class="track-meta-item"><div class="label">${t('js.labelOrigin', 'Origin')}</div><div class="value">${data.origin}</div></div>
+      <div class="track-meta-item"><div class="label">${t('js.labelDestination', 'Destination')}</div><div class="value">${data.destination}</div></div>
+      <div class="track-meta-item"><div class="label">${t('js.labelService', 'Service')}</div><div class="value">${data.service}</div></div>
+      <div class="track-meta-item"><div class="label">${t('js.labelEstDelivery', 'Est. Delivery')}</div><div class="value">${data.estimatedDelivery}</div></div>
+      <div class="track-meta-item"><div class="label">${t('js.labelWeight', 'Weight')}</div><div class="value">${data.weight}</div></div>
+      <div class="track-meta-item"><div class="label">${t('js.labelDimensions', 'Dimensions')}</div><div class="value">${data.dimensions}</div></div>
     </div>
     <div class="track-timeline">
-      <h4><i class="fas fa-route"></i> Shipment Timeline</h4>
+      <h4><i class="fas fa-route"></i> ${t('js.shipmentTimeline', 'Shipment Timeline')}</h4>
       ${timelineHTML}
     </div>
   `;
@@ -187,7 +190,7 @@ const renderTrackResult = (data) => {
 
 const doTrack = async (trackingNumber, resultEl) => {
   if (!trackingNumber) return;
-  resultEl.innerHTML = `<div style="padding:24px;text-align:center;color:var(--gray-600)"><i class="fas fa-spinner fa-spin fa-2x"></i><p style="margin-top:12px">Fetching shipment details...</p></div>`;
+  resultEl.innerHTML = `<div style="padding:24px;text-align:center;color:var(--gray-600)"><i class="fas fa-spinner fa-spin fa-2x"></i><p style="margin-top:12px">${t('js.fetching', 'Fetching shipment details...')}</p></div>`;
   resultEl.classList.remove('hidden');
 
   try {
@@ -198,11 +201,11 @@ const doTrack = async (trackingNumber, resultEl) => {
       resultEl.innerHTML = `<div style="padding:24px;text-align:center">
         <i class="fas fa-search fa-2x" style="color:var(--gray-600)"></i>
         <p style="margin-top:12px;color:var(--error);font-weight:600">${data.message}</p>
-        <p style="font-size:0.88rem;color:var(--gray-600);margin-top:8px">Try demo numbers: GL123456, GL789012, GL345678</p>
+        <p style="font-size:0.88rem;color:var(--gray-600);margin-top:8px">${t('js.tryDemoNumbers', 'Try demo numbers: GL123456, GL789012, GL345678')}</p>
       </div>`;
     }
   } catch {
-    resultEl.innerHTML = `<div style="padding:24px;text-align:center;color:var(--error)"><i class="fas fa-exclamation-circle fa-2x"></i><p style="margin-top:12px">Network error. Please try again.</p></div>`;
+    resultEl.innerHTML = `<div style="padding:24px;text-align:center;color:var(--error)"><i class="fas fa-exclamation-circle fa-2x"></i><p style="margin-top:12px">${t('js.networkError', 'Network error. Please try again.')}</p></div>`;
   }
 };
 
@@ -288,7 +291,7 @@ if (quoteForm) {
         showMsg(msgEl, res.message || 'Something went wrong. Please try again.', 'error');
       }
     } catch {
-      showMsg(msgEl, 'Network error. Please check your connection and try again.', 'error');
+      showMsg(msgEl, t('js.networkErrorConn', 'Network error. Please check your connection and try again.'), 'error');
     } finally {
       setLoading(btn, false);
     }
@@ -336,7 +339,7 @@ if (contactForm) {
         showMsg(msgEl, errMsg, 'error');
       }
     } catch {
-      showMsg(msgEl, 'Network error. Please check your connection and try again.', 'error');
+      showMsg(msgEl, t('js.networkErrorConn', 'Network error. Please check your connection and try again.'), 'error');
     } finally {
       setLoading(btn, false);
     }
@@ -351,11 +354,11 @@ if (newsletterForm) {
     const email = newsletterForm.querySelector('input').value.trim();
     const msgEl = document.getElementById('newsletterMsg');
     if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      msgEl.textContent = '✅ Subscribed! Thank you.';
+      msgEl.textContent = `✅ ${t('js.subscribed', 'Subscribed! Thank you.')}`;
       msgEl.classList.remove('hidden');
       newsletterForm.reset();
     } else {
-      msgEl.textContent = 'Please enter a valid email.';
+      msgEl.textContent = t('js.invalidEmailShort', 'Please enter a valid email.');
       msgEl.style.color = 'var(--error)';
       msgEl.classList.remove('hidden');
     }

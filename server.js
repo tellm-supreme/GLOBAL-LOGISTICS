@@ -2,10 +2,15 @@ require('dotenv').config();
 const express = require('express');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
+const session = require('express-session');
 const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+
+if (!process.env.SESSION_SECRET) {
+  console.warn('⚠️  SESSION_SECRET is not set in .env — using an insecure default. Set it before deploying.');
+}
 
 // ─── Security & Performance Middleware ───────────────────────────────────────
 app.use(helmet({
@@ -40,6 +45,20 @@ app.use(generalLimiter);
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
+// ─── Sessions (admin auth) ───────────────────────────────────────────────────
+app.use(session({
+  secret: process.env.SESSION_SECRET || 'dev-only-insecure-secret-change-me',
+  name: 'connect.sid',
+  resave: false,
+  saveUninitialized: false,
+  cookie: {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax',
+    maxAge: 4 * 60 * 60 * 1000 // 4 hours
+  }
+}));
+
 // ─── Static Files ────────────────────────────────────────────────────────────
 app.use(express.static(path.join(__dirname, 'public'), {
   maxAge: process.env.NODE_ENV === 'production' ? '1d' : 0,
@@ -53,6 +72,11 @@ app.engine('html', require('fs').readFile);
 // ─── Routes ──────────────────────────────────────────────────────────────────
 const apiRoutes = require('./backend/routes');
 app.use('/api', formLimiter, apiRoutes);
+
+const { router: adminAuthRoutes } = require('./backend/adminAuth');
+const adminApiRoutes = require('./backend/adminRoutes');
+app.use('/admin/api/auth', adminAuthRoutes);
+app.use('/admin/api', adminApiRoutes);
 
 // ─── Sitemap ─────────────────────────────────────────────────────────────────
 app.get('/sitemap.xml', (req, res) => {

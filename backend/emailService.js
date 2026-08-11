@@ -76,7 +76,7 @@ const sendAutoReply = async ({ name, email, ticketId }) => {
           <p>Our team will review your message and respond within <strong>24 hours</strong> during business days.</p>
           <div style="background:#f0f7ff;border-left:4px solid #003366;padding:16px;margin:20px 0;border-radius:4px">
             <p style="margin:0;font-weight:bold;color:#003366">Need urgent assistance?</p>
-            <p style="margin:8px 0 0;color:#555">Call us: <a href="tel:+1234567890" style="color:#003366">+1 (234) 567-890</a><br>Email: <a href="mailto:info@globallogistics.com" style="color:#003366">info@globallogistics.com</a></p>
+            <p style="margin:8px 0 0;color:#555">Call us: <a href="tel:+13055550142" style="color:#003366">+1 (305) 555-0142</a><br>Email: <a href="mailto:info@globallogistics.com" style="color:#003366">info@globallogistics.com</a></p>
           </div>
           <p style="color:#666;font-size:14px">Best regards,<br><strong>Global Logistics Customer Support Team</strong></p>
         </div>
