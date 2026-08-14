@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Global Logistics | Zuverlässige Versandlösungen Weltweit",
-    "description": "Global Logistics liefert Ihre Fracht sicher und pünktlich. Luftfracht, Seefracht, Landtransport und Zollabfertigung weltweit. Holen Sie sich noch heute ein kostenloses Angebot."
+    "title": "XpressGlobe Logistics | Zuverlässige Versandlösungen Weltweit",
+    "description": "XpressGlobe Logistics liefert Ihre Fracht sicher und pünktlich. Luftfracht, Seefracht, Landtransport und Zollabfertigung weltweit. Holen Sie sich noch heute ein kostenloses Angebot."
   },
   "topbar": { "hours": "Mo–Fr: 8:00 – 18:00 Uhr" },
   "nav": {
@@ -23,7 +23,7 @@
     "statClients": "Kunden",
     "statOnTime": "Pünktlichkeitsrate",
     "statSupport": "Support",
-    "trackPlaceholder": "Sendungsnummer eingeben (z. B. GL123456)",
+    "trackPlaceholder": "Sendungsnummer eingeben (z. B. XG123456)",
     "trackButton": "Jetzt Verfolgen"
   },
   "services": {
@@ -83,7 +83,7 @@
     "eyebrow": "Echtzeit-Tracking",
     "heading": "Verfolgen Sie Ihre Sendung",
     "subtitle": "Erhalten Sie sofortige Echtzeit-Updates zu Standort und Lieferstatus Ihrer Fracht.",
-    "placeholder": "Sendungsnummer eingeben (z. B. GL123456)",
+    "placeholder": "Sendungsnummer eingeben (z. B. XG123456)",
     "button": "Verfolgen",
     "demoHint": "Demo-Nummern:",
     "featGlobalTitle": "Globale Reichweite",
@@ -97,7 +97,7 @@
   },
   "why": {
     "eyebrow": "Unsere Vorteile",
-    "heading": "Warum Global Logistics Wählen?",
+    "heading": "Warum XpressGlobe Logistics Wählen?",
     "subtitle": "Tausende Unternehmen vertrauen uns ihre wichtigsten Sendungen an. Hier ist der Grund.",
     "c1title": "Pünktliche Lieferung",
     "c1desc": "99,8 % pünktliche Lieferrate mit Geld-zurück-Garantie. Wir versprechen nicht nur, wir liefern.",
@@ -117,7 +117,7 @@
   "about": {
     "eyebrow": "Über Uns",
     "heading": "Seit Über 15 Jahren Bewegen Wir die Fracht der Welt",
-    "p1": "Global Logistics wurde mit einer klaren Mission gegründet: internationalen Versand einfach, zuverlässig und erschwinglich für Unternehmen jeder Größe zu machen. Aus einer kleinen Frachtvermittlung sind wir zu einem Full-Service-Logistikanbieter mit Aktivitäten auf fünf Kontinenten herangewachsen.",
+    "p1": "XpressGlobe Logistics wurde mit einer klaren Mission gegründet: internationalen Versand einfach, zuverlässig und erschwinglich für Unternehmen jeder Größe zu machen. Aus einer kleinen Frachtvermittlung sind wir zu einem Full-Service-Logistikanbieter mit Aktivitäten auf fünf Kontinenten herangewachsen.",
     "p2": "Unser Team aus zertifizierten Frachtspezialisten, Zollmaklern und Logistikexperten arbeitet rund um die Uhr, damit Ihre Waren nahtlos vom Ursprung bis zum Ziel gelangen — mit voller Transparenz und ohne Überraschungen.",
     "point1": "IATA- und FIATA-zertifizierte Frachtfachleute",
     "point2": "Status als Zugelassener Wirtschaftsbeteiligter (AEO)",
@@ -129,8 +129,8 @@
   "testimonials": {
     "eyebrow": "Kundenbewertungen",
     "heading": "Das Sagen Unsere Kunden",
-    "t1quote": "„Global Logistics hat unsere interkontinentale Sendung mit außergewöhnlicher Sorgfalt abgewickelt. Das Echtzeit-Tracking hielt uns bei jedem Schritt auf dem Laufenden. Sehr empfehlenswert!“",
-    "t2quote": "„Wir nutzen Global Logistics seit 3 Jahren für unsere Importe aus Asien. Ihr Zollabfertigungsteam spart uns viel Zeit und vermeidet kostspielige Verzögerungen im Hafen.“",
+    "t1quote": "„XpressGlobe Logistics hat unsere interkontinentale Sendung mit außergewöhnlicher Sorgfalt abgewickelt. Das Echtzeit-Tracking hielt uns bei jedem Schritt auf dem Laufenden. Sehr empfehlenswert!“",
+    "t2quote": "„Wir nutzen XpressGlobe Logistics seit 3 Jahren für unsere Importe aus Asien. Ihr Zollabfertigungsteam spart uns viel Zeit und vermeidet kostspielige Verzögerungen im Hafen.“",
     "t3quote": "„Schnell, professionell und transparente Preise. Unsere Luftfracht von Miami nach London kam einen Tag früher an. Ihr Support-Team ist immer erreichbar, sogar am Wochenende.“"
   },
   "quote": {
@@ -213,7 +213,7 @@
     "labelDimensions": "Abmessungen",
     "shipmentTimeline": "Sendungsverlauf",
     "fetching": "Sendungsdetails werden abgerufen...",
-    "tryDemoNumbers": "Testen Sie die Demo-Nummern: GL123456, GL789012, GL345678",
+    "tryDemoNumbers": "Testen Sie die Demo-Nummern: XG123456, XG789012, XG345678",
     "networkError": "Netzwerkfehler. Bitte versuchen Sie es erneut.",
     "networkErrorConn": "Netzwerkfehler. Überprüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
     "subscribed": "Erfolgreich abonniert! Vielen Dank.",

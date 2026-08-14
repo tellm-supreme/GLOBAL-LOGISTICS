@@ -1,7 +1,7 @@
 {
-  "name": "global-logistics",
+  "name": "xpressglobe-logistics",
   "version": "1.0.0",
-  "description": "Global Logistics - Shipping Company Website",
+  "description": "XpressGlobe Logistics - Shipping Company Website",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -27,6 +27,6 @@
     "freight",
     "cargo"
   ],
-  "author": "Global Logistics",
+  "author": "XpressGlobe Logistics",
   "license": "ISC"
 }

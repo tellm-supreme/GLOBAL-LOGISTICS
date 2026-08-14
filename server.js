@@ -118,7 +118,7 @@ app.use((err, req, res, next) => {
 
 // ─── Start Server ─────────────────────────────────────────────────────────────
 app.listen(PORT, () => {
-  console.log(`\n🚀 Global Logistics server running on http://localhost:${PORT}`);
+  console.log(`\n🚀 XpressGlobe Logistics server running on http://localhost:${PORT}`);
   console.log(`📦 Environment: ${process.env.NODE_ENV || 'development'}`);
   console.log(`\nPress Ctrl+C to stop the server\n`);
 });

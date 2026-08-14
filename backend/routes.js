@@ -27,7 +27,7 @@ router.post('/contact', [
 
   try {
     const { name, email, phone, service, message } = req.body;
-    const ticketId = `GL-${Date.now().toString().slice(-6)}`;
+    const ticketId = `XG-${Date.now().toString().slice(-6)}`;
 
     await emailService.sendContactEmail({ name, email, phone, service, message, ticketId });
     await emailService.sendAutoReply({ name, email, ticketId });

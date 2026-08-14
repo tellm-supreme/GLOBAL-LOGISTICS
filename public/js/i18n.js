@@ -1,11 +1,11 @@
 /* ═══════════════════════════════════════════════════════════════
-   GLOBAL LOGISTICS — i18n Engine
+   XPRESSGLOBE LOGISTICS — i18n Engine
 ═══════════════════════════════════════════════════════════════ */
 
 'use strict';
 
 const I18N_SUPPORTED = ['en', 'es', 'fr', 'de'];
-const I18N_STORAGE_KEY = 'gl_lang';
+const I18N_STORAGE_KEY = 'xg_lang';
 const I18N_CACHE = {};
 
 const i18nGetPath = (obj, path) =>

@@ -24,13 +24,13 @@ const sendContactEmail = async ({ name, email, phone, service, message, ticketId
 
   const transporter = createTransporter();
   await transporter.sendMail({
-    from: `"Global Logistics Website" <${process.env.SMTP_USER}>`,
+    from: `"XpressGlobe Logistics Website" <${process.env.SMTP_USER}>`,
     to: process.env.COMPANY_EMAIL,
     subject: `[${ticketId}] New Inquiry from ${name} - ${service}`,
     html: `
       <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;border:1px solid #e0e0e0;border-radius:8px;overflow:hidden">
         <div style="background:#003366;padding:20px;text-align:center">
-          <h1 style="color:#fff;margin:0;font-size:22px">Global Logistics</h1>
+          <h1 style="color:#fff;margin:0;font-size:22px">XpressGlobe Logistics</h1>
           <p style="color:#4FC3F7;margin:5px 0 0">New Customer Inquiry</p>
         </div>
         <div style="padding:24px">
@@ -45,7 +45,7 @@ const sendContactEmail = async ({ name, email, phone, service, message, ticketId
             <p style="margin:0;font-weight:bold;color:#555">Message:</p>
             <p style="margin:8px 0 0;color:#333;white-space:pre-wrap">${message}</p>
           </div>
-          <p style="margin-top:20px;font-size:12px;color:#999">Sent from Global Logistics website contact form.</p>
+          <p style="margin-top:20px;font-size:12px;color:#999">Sent from XpressGlobe Logistics website contact form.</p>
         </div>
       </div>
     `
@@ -61,27 +61,27 @@ const sendAutoReply = async ({ name, email, ticketId }) => {
 
   const transporter = createTransporter();
   await transporter.sendMail({
-    from: `"Global Logistics" <${process.env.SMTP_USER}>`,
+    from: `"XpressGlobe Logistics" <${process.env.SMTP_USER}>`,
     to: email,
-    subject: `We received your inquiry [${ticketId}] - Global Logistics`,
+    subject: `We received your inquiry [${ticketId}] - XpressGlobe Logistics`,
     html: `
       <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;border:1px solid #e0e0e0;border-radius:8px;overflow:hidden">
         <div style="background:#003366;padding:28px;text-align:center">
-          <h1 style="color:#fff;margin:0;font-size:24px">Global Logistics</h1>
+          <h1 style="color:#fff;margin:0;font-size:24px">XpressGlobe Logistics</h1>
           <p style="color:#4FC3F7;margin:6px 0 0">Reliable Shipping Solutions Worldwide</p>
         </div>
         <div style="padding:28px">
           <p style="font-size:16px">Dear <strong>${name}</strong>,</p>
-          <p>Thank you for contacting <strong>Global Logistics</strong>. We have received your inquiry and assigned it the reference number: <strong style="color:#003366">${ticketId}</strong></p>
+          <p>Thank you for contacting <strong>XpressGlobe Logistics</strong>. We have received your inquiry and assigned it the reference number: <strong style="color:#003366">${ticketId}</strong></p>
           <p>Our team will review your message and respond within <strong>24 hours</strong> during business days.</p>
           <div style="background:#f0f7ff;border-left:4px solid #003366;padding:16px;margin:20px 0;border-radius:4px">
             <p style="margin:0;font-weight:bold;color:#003366">Need urgent assistance?</p>
-            <p style="margin:8px 0 0;color:#555">Call us: <a href="tel:+13055550142" style="color:#003366">+1 (305) 555-0142</a><br>Email: <a href="mailto:info@globallogistics.com" style="color:#003366">info@globallogistics.com</a></p>
+            <p style="margin:8px 0 0;color:#555">Call us: <a href="tel:+13055550142" style="color:#003366">+1 (305) 555-0142</a><br>Email: <a href="mailto:info@xpressglobelogistics.com" style="color:#003366">info@xpressglobelogistics.com</a></p>
           </div>
-          <p style="color:#666;font-size:14px">Best regards,<br><strong>Global Logistics Customer Support Team</strong></p>
+          <p style="color:#666;font-size:14px">Best regards,<br><strong>XpressGlobe Logistics Customer Support Team</strong></p>
         </div>
         <div style="background:#f5f5f5;padding:16px;text-align:center">
-          <p style="margin:0;font-size:12px;color:#999">© ${new Date().getFullYear()} Global Logistics. All rights reserved.</p>
+          <p style="margin:0;font-size:12px;color:#999">© ${new Date().getFullYear()} XpressGlobe Logistics. All rights reserved.</p>
         </div>
       </div>
     `
@@ -98,13 +98,13 @@ const sendQuoteRequest = async (data) => {
 
   const transporter = createTransporter();
   await transporter.sendMail({
-    from: `"Global Logistics Website" <${process.env.SMTP_USER}>`,
+    from: `"XpressGlobe Logistics Website" <${process.env.SMTP_USER}>`,
     to: process.env.COMPANY_EMAIL,
     subject: `[${data.quoteId}] New Quote Request - ${data.shipmentType} from ${data.origin} to ${data.destination}`,
     html: `
       <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;border:1px solid #e0e0e0;border-radius:8px;overflow:hidden">
         <div style="background:#003366;padding:20px;text-align:center">
-          <h1 style="color:#fff;margin:0;font-size:22px">Global Logistics</h1>
+          <h1 style="color:#fff;margin:0;font-size:22px">XpressGlobe Logistics</h1>
           <p style="color:#4FC3F7;margin:5px 0 0">New Quote Request</p>
         </div>
         <div style="padding:24px">

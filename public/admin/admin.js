@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   GLOBAL LOGISTICS — Admin Panel JavaScript
+   XPRESSGLOBE LOGISTICS — Admin Panel JavaScript
 ═══════════════════════════════════════════════════════════════ */
 
 'use strict';

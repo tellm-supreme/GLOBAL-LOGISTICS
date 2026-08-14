@@ -1,4 +1,4 @@
-# 🚢 Global Logistics — Website
+# 🚢 XpressGlobe Logistics — Website
 
 A fully functional shipping company website built with Node.js + Express backend.
 
@@ -63,7 +63,7 @@ http://localhost:3000
 
 ## 📂 Project Structure
 ```
-global-logistics/
+xpressglobe-logistics/
 ├── server.js              # Express app entry point
 ├── .env                   # Environment variables (edit this)
 ├── package.json
@@ -130,7 +130,7 @@ The selector in the top-right corner switches the whole site between English, Sp
 ## 🔧 Customisation
 
 ### Change company details
-Edit `public/index.html` and `public/i18n/*.json` — search for "Global Logistics", phone numbers, email, and address.
+Edit `public/index.html` and `public/i18n/*.json` — search for "XpressGlobe Logistics", phone numbers, email, and address.
 
 ### Manage tracking data
 Use the admin panel at `/admin`, or edit `backend/data/shipments.json` directly. For production scale, replace `backend/shipmentStore.js` with a real database.

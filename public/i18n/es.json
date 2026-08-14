@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Global Logistics | Soluciones de Envío Confiables en Todo el Mundo",
-    "description": "Global Logistics entrega su carga de forma segura y puntual. Servicios de transporte aéreo, marítimo, terrestre y despacho de aduanas en todo el mundo. Solicite una cotización gratis hoy."
+    "title": "XpressGlobe Logistics | Soluciones de Envío Confiables en Todo el Mundo",
+    "description": "XpressGlobe Logistics entrega su carga de forma segura y puntual. Servicios de transporte aéreo, marítimo, terrestre y despacho de aduanas en todo el mundo. Solicite una cotización gratis hoy."
   },
   "topbar": { "hours": "Lun–Vie: 8:00 – 18:00" },
   "nav": {
@@ -23,7 +23,7 @@
     "statClients": "Clientes",
     "statOnTime": "Puntualidad",
     "statSupport": "Soporte",
-    "trackPlaceholder": "Ingrese el número de rastreo (ej. GL123456)",
+    "trackPlaceholder": "Ingrese el número de rastreo (ej. XG123456)",
     "trackButton": "Rastrear Ahora"
   },
   "services": {
@@ -83,7 +83,7 @@
     "eyebrow": "Rastreo en Tiempo Real",
     "heading": "Rastree Su Envío",
     "subtitle": "Obtenga actualizaciones instantáneas y en tiempo real sobre la ubicación y el estado de entrega de su carga.",
-    "placeholder": "Ingrese el número de rastreo (ej. GL123456)",
+    "placeholder": "Ingrese el número de rastreo (ej. XG123456)",
     "button": "Rastrear",
     "demoHint": "Números de demostración:",
     "featGlobalTitle": "Alcance Global",
@@ -97,7 +97,7 @@
   },
   "why": {
     "eyebrow": "Nuestras Ventajas",
-    "heading": "¿Por Qué Elegir Global Logistics?",
+    "heading": "¿Por Qué Elegir XpressGlobe Logistics?",
     "subtitle": "Miles de empresas confían en nosotros para sus envíos más importantes. Esta es la razón.",
     "c1title": "Entrega Puntual",
     "c1desc": "99.8% de tasa de entrega puntual respaldada por una garantía de devolución de dinero. No solo prometemos, cumplimos.",
@@ -117,7 +117,7 @@
   "about": {
     "eyebrow": "Nosotros",
     "heading": "Más de 15 Años Moviendo la Carga del Mundo",
-    "p1": "Global Logistics se fundó con una misión clara: hacer que el envío internacional sea simple, confiable y asequible para empresas de todos los tamaños. De ser una pequeña agencia de carga, hemos crecido hasta convertirnos en un proveedor logístico integral con operaciones en cinco continentes.",
+    "p1": "XpressGlobe Logistics se fundó con una misión clara: hacer que el envío internacional sea simple, confiable y asequible para empresas de todos los tamaños. De ser una pequeña agencia de carga, hemos crecido hasta convertirnos en un proveedor logístico integral con operaciones en cinco continentes.",
     "p2": "Nuestro equipo de especialistas en carga certificados, agentes aduanales y profesionales de logística trabaja las 24 horas para garantizar que sus mercancías se muevan sin contratiempos desde el origen hasta el destino, con total transparencia y cero sorpresas.",
     "point1": "Profesionales de carga certificados por IATA y FIATA",
     "point2": "Estatus de Operador Económico Autorizado (OEA)",
@@ -129,8 +129,8 @@
   "testimonials": {
     "eyebrow": "Opiniones de Clientes",
     "heading": "Lo Que Dicen Nuestros Clientes",
-    "t1quote": "\"Global Logistics manejó nuestro envío intercontinental con un cuidado excepcional. El rastreo en tiempo real nos mantuvo informados en cada paso. ¡Muy recomendable!\"",
-    "t2quote": "\"Llevamos 3 años usando Global Logistics para nuestras importaciones desde Asia. Su equipo de despacho aduanero nos ahorra mucho tiempo y evita costosos retrasos en el puerto.\"",
+    "t1quote": "\"XpressGlobe Logistics manejó nuestro envío intercontinental con un cuidado excepcional. El rastreo en tiempo real nos mantuvo informados en cada paso. ¡Muy recomendable!\"",
+    "t2quote": "\"Llevamos 3 años usando XpressGlobe Logistics para nuestras importaciones desde Asia. Su equipo de despacho aduanero nos ahorra mucho tiempo y evita costosos retrasos en el puerto.\"",
     "t3quote": "\"Rápidos, profesionales y con precios transparentes. Nuestro envío aéreo de Miami a Londres llegó un día antes. Su equipo de soporte siempre está disponible, incluso los fines de semana.\""
   },
   "quote": {
@@ -213,7 +213,7 @@
     "labelDimensions": "Dimensiones",
     "shipmentTimeline": "Cronología del Envío",
     "fetching": "Obteniendo detalles del envío...",
-    "tryDemoNumbers": "Pruebe con los números de demostración: GL123456, GL789012, GL345678",
+    "tryDemoNumbers": "Pruebe con los números de demostración: XG123456, XG789012, XG345678",
     "networkError": "Error de red. Por favor, inténtelo de nuevo.",
     "networkErrorConn": "Error de red. Verifique su conexión e inténtelo de nuevo.",
     "subscribed": "¡Suscripción exitosa! Gracias.",

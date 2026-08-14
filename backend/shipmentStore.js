@@ -32,7 +32,7 @@ const get = (trackingNumber) => {
 const generateTrackingNumber = (shipments) => {
   let candidate;
   do {
-    candidate = `GL${Math.floor(100000 + Math.random() * 900000)}`;
+    candidate = `XG${Math.floor(100000 + Math.random() * 900000)}`;
   } while (shipments[candidate]);
   return candidate;
 };

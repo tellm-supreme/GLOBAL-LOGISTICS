@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   GLOBAL LOGISTICS — Main JavaScript
+   XPRESSGLOBE LOGISTICS — Main JavaScript
 ═══════════════════════════════════════════════════════════════ */
 
 'use strict';
@@ -201,7 +201,7 @@ const doTrack = async (trackingNumber, resultEl) => {
       resultEl.innerHTML = `<div style="padding:24px;text-align:center">
         <i class="fas fa-search fa-2x" style="color:var(--gray-600)"></i>
         <p style="margin-top:12px;color:var(--error);font-weight:600">${data.message}</p>
-        <p style="font-size:0.88rem;color:var(--gray-600);margin-top:8px">${t('js.tryDemoNumbers', 'Try demo numbers: GL123456, GL789012, GL345678')}</p>
+        <p style="font-size:0.88rem;color:var(--gray-600);margin-top:8px">${t('js.tryDemoNumbers', 'Try demo numbers: XG123456, XG789012, XG345678')}</p>
       </div>`;
     }
   } catch {

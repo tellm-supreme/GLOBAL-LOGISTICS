@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Global Logistics | Solutions d'Expédition Fiables dans le Monde Entier",
-    "description": "Global Logistics livre votre cargaison en toute sécurité et à temps. Fret aérien, fret maritime, transport terrestre et services de dédouanement dans le monde entier. Obtenez un devis gratuit dès aujourd'hui."
+    "title": "XpressGlobe Logistics | Solutions d'Expédition Fiables dans le Monde Entier",
+    "description": "XpressGlobe Logistics livre votre cargaison en toute sécurité et à temps. Fret aérien, fret maritime, transport terrestre et services de dédouanement dans le monde entier. Obtenez un devis gratuit dès aujourd'hui."
   },
   "topbar": { "hours": "Lun–Ven : 8h00 – 18h00" },
   "nav": {
@@ -23,7 +23,7 @@
     "statClients": "Clients",
     "statOnTime": "Taux de Ponctualité",
     "statSupport": "Assistance",
-    "trackPlaceholder": "Entrez le numéro de suivi (ex. GL123456)",
+    "trackPlaceholder": "Entrez le numéro de suivi (ex. XG123456)",
     "trackButton": "Suivre Maintenant"
   },
   "services": {
@@ -83,7 +83,7 @@
     "eyebrow": "Suivi en Temps Réel",
     "heading": "Suivez Votre Envoi",
     "subtitle": "Obtenez des mises à jour instantanées et en temps réel sur l'emplacement et le statut de livraison de votre cargaison.",
-    "placeholder": "Entrez le numéro de suivi (ex. GL123456)",
+    "placeholder": "Entrez le numéro de suivi (ex. XG123456)",
     "button": "Suivre",
     "demoHint": "Numéros de démonstration :",
     "featGlobalTitle": "Portée Mondiale",
@@ -97,7 +97,7 @@
   },
   "why": {
     "eyebrow": "Nos Avantages",
-    "heading": "Pourquoi Choisir Global Logistics ?",
+    "heading": "Pourquoi Choisir XpressGlobe Logistics ?",
     "subtitle": "Des milliers d'entreprises nous confient leurs envois les plus importants. Voici pourquoi.",
     "c1title": "Livraison Ponctuelle",
     "c1desc": "99,8 % de taux de livraison à temps, soutenu par une garantie de remboursement. Nous ne promettons pas, nous livrons.",
@@ -117,7 +117,7 @@
   "about": {
     "eyebrow": "À Propos",
     "heading": "Plus de 15 Ans à Transporter le Fret du Monde",
-    "p1": "Global Logistics a été fondée avec une mission unique : rendre l'expédition internationale simple, fiable et abordable pour les entreprises de toutes tailles. D'un petit courtage en fret, nous sommes devenus un prestataire logistique complet, présent sur cinq continents.",
+    "p1": "XpressGlobe Logistics a été fondée avec une mission unique : rendre l'expédition internationale simple, fiable et abordable pour les entreprises de toutes tailles. D'un petit courtage en fret, nous sommes devenus un prestataire logistique complet, présent sur cinq continents.",
     "p2": "Notre équipe de spécialistes du fret certifiés, de courtiers en douane et de professionnels de la logistique travaille 24h/24 et 7j/7 pour garantir que vos marchandises circulent sans encombre de l'origine à la destination, en toute transparence et sans surprise.",
     "point1": "Professionnels du fret certifiés IATA et FIATA",
     "point2": "Statut d'Opérateur Économique Agréé (OEA)",
@@ -129,8 +129,8 @@
   "testimonials": {
     "eyebrow": "Avis Clients",
     "heading": "Ce Que Disent Nos Clients",
-    "t1quote": "« Global Logistics a géré notre envoi intercontinental avec un soin exceptionnel. Le suivi en temps réel nous a tenus informés à chaque étape. Vivement recommandé ! »",
-    "t2quote": "« Nous faisons appel à Global Logistics pour nos importations d'Asie depuis 3 ans. Leur équipe de dédouanement nous fait gagner beaucoup de temps et évite des retards coûteux au port. »",
+    "t1quote": "« XpressGlobe Logistics a géré notre envoi intercontinental avec un soin exceptionnel. Le suivi en temps réel nous a tenus informés à chaque étape. Vivement recommandé ! »",
+    "t2quote": "« Nous faisons appel à XpressGlobe Logistics pour nos importations d'Asie depuis 3 ans. Leur équipe de dédouanement nous fait gagner beaucoup de temps et évite des retards coûteux au port. »",
     "t3quote": "« Rapide, professionnel et des tarifs transparents. Notre fret aérien de Miami à Londres est arrivé un jour en avance. Leur équipe d'assistance est toujours joignable, même le week-end. »"
   },
   "quote": {
@@ -213,7 +213,7 @@
     "labelDimensions": "Dimensions",
     "shipmentTimeline": "Chronologie de l'Envoi",
     "fetching": "Récupération des détails de l'envoi...",
-    "tryDemoNumbers": "Essayez les numéros de démonstration : GL123456, GL789012, GL345678",
+    "tryDemoNumbers": "Essayez les numéros de démonstration : XG123456, XG789012, XG345678",
     "networkError": "Erreur réseau. Veuillez réessayer.",
     "networkErrorConn": "Erreur réseau. Vérifiez votre connexion et réessayez.",
     "subscribed": "Abonnement réussi ! Merci.",
